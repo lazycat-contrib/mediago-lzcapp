@@ -7,8 +7,8 @@ application:
     - /
 services:
   mediago:
-    # upstream: docker.io/caorushizi/mediago:3.5.0
-    image: docker.1ms.run/caorushizi/mediago:3.5.0
+    # upstream: docker.io/caorushizi/mediago:3.6.0
+    image: docker.1ms.run/caorushizi/mediago:3.6.0
     environment:
       - TZ=Asia/Shanghai
     binds:
